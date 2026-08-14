@@ -12,7 +12,7 @@ keywords = ["seurat", "monocle3", "pseudotime", "principal-graph", "single-cell"
 [metadata]
 difficulty = "hard"
 category = "workflow-algorithm-bench"
-authoring_state = "under-construction"
+authoring_state = "accepted"
 tags = ["bioinformatics", "single-step", "separate-verifier", "no-network"]
 execution_target = "cpu"
 

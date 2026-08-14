@@ -23,6 +23,6 @@
   "reference_runtime": {
     "image": "quay.io/biocontainers/r-monocle3@sha256:513fa87e98bebc2bc81442d779788866acfe9c29d42ec345db65d9818405050a",
     "monocle3_version": "1.4.26",
-    "r_version": "4.4"
+    "r_version": "4.4.3"
   }
 }
