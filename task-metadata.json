@@ -1,0 +1,8 @@
+{
+  "algorithm": "principal-graph cell projection and root-oriented geodesic pseudotime",
+  "donor": "Monocle3 1.4.26",
+  "host": "Seurat 5.5.1.9000",
+  "id": "ALGOBRIDGE-0003",
+  "oracle_reference": "real locked Monocle3 project2MST plus order_cells",
+  "scope": "bounded named 2D/3D embeddings with a supplied small undirected principal graph"
+}
